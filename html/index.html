@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>web-page</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="main">
+    <form action="https://httpbin.org/post" method="POST">
+        <label>Name:</label><br>
+        <label>
+            <input type="text" name="Name" required>
+        </label><br>
+
+        <label>Email:</label><br>
+        <label>
+            <input type="email" name="Email" required>
+        </label><br>
+
+        <label>Topic:</label><br>
+        <label>
+            <input type="text" name="topic" required>
+        </label><br>
+
+        <label>Message:</label>
+        <label>
+            <input type="text" name="message" required>
+        </label>
+
+        <button type="submit">Send</button>
+
+        <label>Rating (1–5):</label><br>
+    <div class="rating">
+        <label><input type="radio" name="rating" value="1" required> 1 </label>
+        <label><input type="radio" name="rating" value="2"> 2 </label>
+        <label><input type="radio" name="rating" value="3"> 3 </label>
+        <label><input type="radio" name="rating" value="4"> 4 </label>
+        <label><input type="radio" name="rating" value="5"> 5 </label>
+    </div>
+
+    <label>
+        <input type="checkbox" name="agree" required>
+        I agree with all
+    </label>
+
+
+    </form>
+</body>
+
+</html>
